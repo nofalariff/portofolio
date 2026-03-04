@@ -5,32 +5,98 @@
 }
 
 .logo {
-  font-size: 24px;
+  font-size: 30px;
   font-weight: bold;
-  color: white;
+  color: #111;
 }
 
-nav {
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8f8f8;
+  color: #111;
+}
+
+/* NAVBAR */
+.site-header {
+  padding: 20px 60px;
+}
+
+.navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 20px 50px;
-  background-color: #333;
 }
 
-.nav-link {
-  margin-left: auto;
+.nav-links {
+  display: flex;
+  gap: 30px;
   list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #111;
+  font-weight: 500;
+}
+
+/* HERO SECTION */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 60px;
+  min-height: 90vh;
+  gap: 40px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.hero-buttons {
   display: flex;
   gap: 20px;
 }
 
-.nav-link a {
-  text-decoration: none;
+.btn-primary {
+  background-color: #111;
   color: white;
-  font-size: 18px;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 30px;
+  transition: 0.3s;
 }
 
-.nav-link a:hover {
-  color: #ff6347;
+.btn-primary:hover {
+  background-color: #333;
+}
+
+.btn-secondary {
+  text-decoration: none;
+  color: #111;
+  font-weight: 500;
+}
+
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 20px;
 }
